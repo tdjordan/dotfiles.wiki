@@ -1,6 +1,3 @@
-Thom Jordan's personal dotfiles
-
-
 # Installation
 
 First, let's clone the repository.
