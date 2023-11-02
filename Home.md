@@ -11,3 +11,10 @@ Now let's checkout from the bare repository.
 ```bash
 git --git-dir=$HOME/.files.git --work-tree=$HOME checkout
 ```
+
+Create initial local customization files.
+
+```bash
+touch .bash_local
+touch .paths.local
+```
