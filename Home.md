@@ -34,5 +34,5 @@ Install Homebrew
 Initial Bundle Installation of base tools
 
 ```bash
-brew bundle
+brew bundle --verbose
 ```
