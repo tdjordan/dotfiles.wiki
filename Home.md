@@ -12,6 +12,12 @@ Now let's checkout from the bare repository.
 git --git-dir=$HOME/.files.git --work-tree=$HOME checkout
 ```
 
+Hide `untracked` files from `git status`
+
+```bash
+git --git-dir=$HOME/.files.git --work-tree=$HOME config --local status.showUntrackedFiles no
+```
+
 Create initial local customization files.
 
 ```bash
