@@ -42,3 +42,16 @@ Initial Bundle Installation of base tools
 ```bash
 brew bundle --verbose
 ```
+
+Install Nix
+
+```bash
+curl --proto '=https' --tlsv1.2 -sSf -L https://install.determinate.systems/nix | sh -s -- install --determinate --extra-conf "trusted-users = root $(whoami)"
+```
+
+## Useful utilities in Nix
+
+```bash
+nix profile add github:peterldowns/nix-search-cli
+nix profile add nixpkgs#devenv
+```
